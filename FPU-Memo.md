@@ -1,4 +1,4 @@
-Vivado で正しく終生たもの
+Vivado で正しく終えたもの
 
 - fadd, fsub (3 Clock)
   - 155.25 + 72.5 = 227.75
