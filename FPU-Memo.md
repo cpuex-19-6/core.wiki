@@ -12,3 +12,5 @@ Vivado で正しく終えたもの
 - fsqrt (fadd * 3, fdiv * 3)
   - sqrt(169) = 13
   - sqrt(5929) = 77
+- itof
+  - 3 -> 3.0
