@@ -1,4 +1,3 @@
 - fadd を2クロックに減らす
 - fmul もできれば2クロックに減らしたい
 - fsqrt を [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root) で高速化（現状初期値からニュートン法3ステップだが、1or2ステップに減らしたい）
-- fhalf をハードウェア実装する？
